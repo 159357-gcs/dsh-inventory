@@ -1,0 +1,4 @@
+# dsh-inventory bundle patch
+- insert:
+    - id: dsh-inventory
+      name: dsh-inventory

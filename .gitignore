@@ -1,0 +1,5 @@
+node_modules/
+data/summaries.json
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Installed",
+    "description": "One page showing the skills, tools, MCP servers, and plugins of this profile, with forms to add a skill (including from a link), MCP server (with a token), or plugin.",
+    "detail": "docs/DETAIL.md"
+  }
+}
