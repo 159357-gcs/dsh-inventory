@@ -1,5 +1,7 @@
 # 已装清单（dsh-inventory）
 
+<img src="assets/icon-180.png" width="96" alt="已装清单图标">
+
 一个给 DeepSeek Harness 用的小插件。装好之后，设置页会多出一页「已装清单」，把你这个 profile 里真正在跑的东西摊开：技能、工具、MCP 服务器、插件。
 
 不用再翻配置文件猜自己装了什么。
